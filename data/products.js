@@ -1,0 +1,140 @@
+export const products = [
+  {
+    id: 'house-blend-beans',
+    name: 'House Blend Beans 250g',
+    category: 'Coffee Beans',
+    price: 1200,
+    originalPrice: null,
+    description: 'Our signature house blend. Medium roast with notes of chocolate and caramel. Perfect for espresso and drip coffee.',
+    inStock: true,
+    image: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=800&q=80',
+    rating: 4.7,
+    reviews: 156,
+    details: ['250g whole beans', 'Medium roast', 'Origin: Brazil & Colombia', 'Best for: Espresso, Drip']
+  },
+  {
+    id: 'ethiopia-beans',
+    name: 'Single Origin Ethiopia Beans',
+    category: 'Coffee Beans',
+    price: 1800,
+    originalPrice: null,
+    description: 'Premium Ethiopian Yirgacheffe beans. Light roast with floral and citrus notes. For the coffee connoisseur.',
+    inStock: true,
+    image: 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80',
+    rating: 4.9,
+    reviews: 89,
+    details: ['250g whole beans', 'Light roast', 'Origin: Ethiopia Yirgacheffe', 'Best for: Pour over, French press']
+  },
+  {
+    id: 'cardamom-blend',
+    name: 'Cardamom Blend (Pakistani Special)',
+    category: 'Coffee Beans',
+    price: 1400,
+    originalPrice: null,
+    description: 'Special blend infused with cardamom. Perfect for making traditional desi chai and Turkish coffee.',
+    inStock: true,
+    image: 'https://images.unsplash.com/photo-1611564359817-1c7e6d7e4adb?w=800&q=80',
+    rating: 4.8,
+    reviews: 134,
+    details: ['250g ground coffee', 'Medium-dark roast', 'Cardamom infused', 'Best for: Turkish coffee, Chai']
+  },
+  {
+    id: 'french-press',
+    name: 'French Press 600ml',
+    category: 'Equipment',
+    price: 2500,
+    originalPrice: null,
+    description: 'Premium borosilicate glass French press. Makes 3-4 cups of rich, full-bodied coffee.',
+    inStock: true,
+    image: 'https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=800&q=80',
+    rating: 4.6,
+    reviews: 78,
+    details: ['600ml capacity', 'Borosilicate glass', 'Stainless steel filter', 'Dishwasher safe']
+  },
+  {
+    id: 'chemex-pour-over',
+    name: 'Chemex Pour Over',
+    category: 'Equipment',
+    price: 3200,
+    originalPrice: 3800,
+    description: 'Classic Chemex pour over coffee maker. Elegant design, clean taste. Includes 100 filters.',
+    inStock: true,
+    image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80',
+    rating: 4.8,
+    reviews: 92,
+    details: ['6-cup capacity', 'Hand-blown glass', 'Includes 100 filters', 'Wood collar and leather tie']
+  },
+  {
+    id: 'beanscene-mug',
+    name: 'BeanScene Mug (Branded)',
+    category: 'Merchandise',
+    price: 850,
+    originalPrice: null,
+    description: 'Official BeanScene ceramic mug. Perfect size for your morning coffee. Microwave and dishwasher safe.',
+    inStock: true,
+    image: 'https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=800&q=80',
+    rating: 4.5,
+    reviews: 203,
+    details: ['350ml capacity', 'Ceramic', 'BeanScene logo', 'Microwave & dishwasher safe']
+  },
+  {
+    id: 'manual-grinder',
+    name: 'Coffee Grinder Manual',
+    category: 'Equipment',
+    price: 1900,
+    originalPrice: 2200,
+    description: 'Portable manual coffee grinder with ceramic burrs. Adjustable grind settings for all brew methods.',
+    inStock: true,
+    image: 'https://images.unsplash.com/photo-1587049352846-4a222e784422?w=800&q=80',
+    rating: 4.7,
+    reviews: 145,
+    details: ['Ceramic burr grinder', 'Adjustable settings', 'Portable', 'Easy to clean']
+  },
+  {
+    id: 'cold-brew-bottle',
+    name: 'Cold Brew Bottle',
+    category: 'Equipment',
+    price: 1600,
+    originalPrice: null,
+    description: 'Make cold brew at home. 1L capacity with built-in filter. Brew overnight, enjoy for days.',
+    inStock: false,
+    image: 'https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=800&q=80',
+    rating: 4.6,
+    reviews: 67,
+    details: ['1L capacity', 'Built-in filter', 'BPA-free', 'Refrigerator safe']
+  },
+  {
+    id: 'gift-set',
+    name: 'Gift Set (Beans + Mug)',
+    category: 'Gift Sets',
+    price: 2800,
+    originalPrice: 3200,
+    description: 'Perfect gift for coffee lovers. Includes 250g house blend beans and branded BeanScene mug in gift box.',
+    inStock: true,
+    image: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800&q=80',
+    rating: 4.9,
+    reviews: 112,
+    details: ['House blend 250g', 'BeanScene mug', 'Gift wrapped', 'Greeting card included']
+  },
+  {
+    id: 'aeropress-kit',
+    name: 'Aeropress Kit',
+    category: 'Equipment',
+    price: 3500,
+    originalPrice: null,
+    description: 'Complete Aeropress kit. Makes smooth, rich coffee in under 2 minutes. Includes 350 filters.',
+    inStock: true,
+    image: 'https://images.unsplash.com/photo-1611564359817-1c7e6d7e4adb?w=800&q=80',
+    rating: 4.8,
+    reviews: 178,
+    details: ['Complete kit', 'Includes 350 filters', 'Travel-friendly', 'Easy cleanup']
+  }
+];
+
+export const productCategories = [
+  'All',
+  'Coffee Beans',
+  'Equipment',
+  'Merchandise',
+  'Gift Sets'
+];
